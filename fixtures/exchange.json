@@ -1,0 +1,254 @@
+{
+  "models": [
+    {
+      "id": "REV-A",
+      "mode": "elapsed",
+      "lifetime": 282,
+      "low_temp": 55,
+      "high_temp": 65
+    },
+    {
+      "id": "REV-B",
+      "mode": "in_band",
+      "lifetime": 210,
+      "low_temp": 52,
+      "high_temp": 67
+    },
+    {
+      "id": "REV-C",
+      "mode": "in_band",
+      "lifetime": 160,
+      "low_temp": 53,
+      "high_temp": 64
+    }
+  ],
+  "pieces": [
+    {
+      "id": "J11",
+      "revision": "REV-A",
+      "batch": "P501",
+      "station": "WH"
+    },
+    {
+      "id": "J12",
+      "revision": "REV-B",
+      "batch": "P501",
+      "station": "WH"
+    },
+    {
+      "id": "J13",
+      "revision": "REV-B",
+      "batch": "P501",
+      "station": "VAN-2"
+    },
+    {
+      "id": "J14",
+      "revision": "REV-C",
+      "batch": "P501",
+      "station": "WH"
+    },
+    {
+      "id": "J21",
+      "revision": "REV-B",
+      "batch": "P505",
+      "station": "WH"
+    },
+    {
+      "id": "J22",
+      "revision": "REV-B",
+      "batch": "P505",
+      "station": "WH"
+    }
+  ],
+  "orders": [
+    {
+      "id": "W1",
+      "station": "东线左",
+      "team": "CREW-1",
+      "allowed": [
+        "REV-A",
+        "REV-B"
+      ],
+      "min_remaining": 120,
+      "group": "PAIR"
+    },
+    {
+      "id": "W2",
+      "station": "东线右",
+      "team": "CREW-1",
+      "allowed": [
+        "REV-B"
+      ],
+      "min_remaining": 95,
+      "group": "PAIR"
+    },
+    {
+      "id": "W3",
+      "station": "南线1",
+      "team": "CREW-2",
+      "allowed": [
+        "REV-B",
+        "REV-C"
+      ],
+      "min_remaining": 65,
+      "group": "SINGLE"
+    },
+    {
+      "id": "W4",
+      "station": "南线2",
+      "team": "CREW-2",
+      "allowed": [
+        "REV-B"
+      ],
+      "min_remaining": 95,
+      "group": "OTHER"
+    }
+  ],
+  "activation": [
+    {
+      "id": "ACT-1",
+      "serial": "J11",
+      "started": "2027-01-18T08:00:00+08:00",
+      "state": "ok",
+      "entered": "2027-01-18T08:00:00+08:00"
+    },
+    {
+      "id": "ACT-2",
+      "serial": "J12",
+      "started": "2027-01-18T08:00:00+08:00",
+      "state": "ok",
+      "entered": "2027-01-18T08:01:00+08:00"
+    },
+    {
+      "id": "ACT-3",
+      "serial": "J13",
+      "started": "2027-01-18T08:15:00+08:00",
+      "state": "ok",
+      "entered": "2027-01-18T08:20:00+08:00"
+    },
+    {
+      "id": "ACT-4",
+      "serial": "J14",
+      "started": "2027-01-18T09:15:00+08:00",
+      "state": "never_started",
+      "entered": "2027-01-18T09:25:00+08:00"
+    },
+    {
+      "id": "ACT-5",
+      "serial": "J21",
+      "started": "2027-01-18T10:15:00+08:00",
+      "state": "ok",
+      "entered": "2027-01-18T10:15:00+08:00"
+    },
+    {
+      "id": "ACT-6",
+      "serial": "J22",
+      "started": "2027-01-18T10:15:00+08:00",
+      "state": "unconfirmed",
+      "entered": "2027-01-18T10:15:00+08:00"
+    }
+  ],
+  "segments": [
+    {
+      "id": "G-1",
+      "activation": "ACT-2",
+      "low": "2027-01-18T08:00:00+08:00",
+      "high": "2027-01-18T09:30:00+08:00",
+      "temperature": 57,
+      "replaces": null,
+      "arrived": "2027-01-18T09:31:00+08:00"
+    },
+    {
+      "id": "G-2",
+      "activation": "ACT-2",
+      "low": "2027-01-18T09:30:00+08:00",
+      "high": "2027-01-18T10:15:00+08:00",
+      "temperature": 42,
+      "replaces": null,
+      "arrived": "2027-01-18T10:15:00+08:00"
+    },
+    {
+      "id": "G-3",
+      "activation": "ACT-2",
+      "low": "2027-01-18T09:30:00+08:00",
+      "high": "2027-01-18T10:15:00+08:00",
+      "temperature": 58,
+      "replaces": "G-2",
+      "arrived": "2027-01-18T11:20:00+08:00"
+    },
+    {
+      "id": "G-7",
+      "activation": "ACT-2",
+      "low": "2027-01-18T10:15:00+08:00",
+      "high": "2027-01-18T11:00:00+08:00",
+      "temperature": 42,
+      "replaces": null,
+      "arrived": "2027-01-18T11:00:00+08:00"
+    },
+    {
+      "id": "G-4",
+      "activation": "ACT-3",
+      "low": "2027-01-18T08:15:00+08:00",
+      "high": "2027-01-18T09:45:00+08:00",
+      "temperature": 59,
+      "replaces": null,
+      "arrived": "2027-01-18T09:45:00+08:00"
+    },
+    {
+      "id": "G-5",
+      "activation": "ACT-3",
+      "low": "2027-01-18T09:45:00+08:00",
+      "high": "2027-01-18T10:15:00+08:00",
+      "temperature": null,
+      "replaces": null,
+      "arrived": "2027-01-18T10:40:00+08:00"
+    },
+    {
+      "id": "G-6",
+      "activation": "ACT-5",
+      "low": "2027-01-18T10:15:00+08:00",
+      "high": "2027-01-18T11:00:00+08:00",
+      "temperature": 56,
+      "replaces": null,
+      "arrived": "2027-01-18T11:01:00+08:00"
+    }
+  ],
+  "receipts": [
+    {
+      "id": "HO-1",
+      "serial": "J12",
+      "order": "W2",
+      "actor": "CREW-1",
+      "state": "picked",
+      "happened": "2027-01-18T10:15:00+08:00",
+      "arrived": "2027-01-18T10:17:00+08:00"
+    },
+    {
+      "id": "HO-2",
+      "serial": "J12",
+      "order": "W2",
+      "actor": "CREW-1",
+      "state": "installed",
+      "happened": "2027-01-18T10:45:00+08:00",
+      "arrived": "2027-01-18T11:51:00+08:00"
+    },
+    {
+      "id": "HO-3",
+      "serial": "J13",
+      "order": "W3",
+      "actor": "CREW-2",
+      "state": "returned",
+      "happened": "2027-01-18T10:22:00+08:00",
+      "arrived": "2027-01-18T11:30:00+08:00"
+    },
+    {
+      "id": "HO-4",
+      "serial": "J11",
+      "order": "W1",
+      "actor": "CREW-1",
+      "state": "installed",
+      "happened": "2027-01-18T10:30:00+08:00",
+      "arrived": "2027-01-18T10:55:00+08:00"
+    }
+  ]
+}
